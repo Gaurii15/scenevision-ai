@@ -28,13 +28,13 @@ Along with the predicted class, the application displays prediction probabilitie
 
   ## 🖥️ App Preview
 
-(screenshots/sv_1.png)
+![SceneVision AI App](screenshots/sv_1.png)
 --
-(screenshots/sv_2.png)
+![SceneVision AI App](screenshots/sv_2.png)
 --
-(screenshots/sv_3.png)
+![SceneVision AI App](screenshots/sv_3.png)
 --
-(screenshots/sv_4.png)
+![SceneVision AI App](screenshots/sv_4.png)
 
 ## 🧠 Model Performance
 
