@@ -65,6 +65,9 @@ The visualization uses color intensity to represent model attention:
 - OpenCV
 - Streamlit
 
+##### Dataset Link
+https://www.kaggle.com/datasets/puneet6060/intel-image-classification
+
 ## 📂 Project Structure
 
 ```text
