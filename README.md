@@ -28,13 +28,13 @@ Along with the predicted class, the application displays prediction probabilitie
 
   ## 🖥️ App Preview
 
-(images/sv_1.png)
+(screenshots/sv_1.png)
 --
-(images/sv_2.png)
+(screenshots/sv_2.png)
 --
-(images/sv_3.png)
+(screenshots/sv_3.png)
 --
-(images/sv_4.png)
+(screenshots/sv_4.png)
 
 ## 🧠 Model Performance
 
